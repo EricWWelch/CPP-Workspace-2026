@@ -1,41 +1,13 @@
-# Prerequisites
-*.d
+# 1. Ignore all files that have NO extension (The common Mac/Linux executable format)
+*
+!*.*
+!*/
 
-# Compiled Object files
-*.slo
-*.lo
+# 2. Ignore common compiled object and library files
 *.o
-*.obj
-
-# Precompiled Headers
-*.gch
-*.pch
-
-# Linker files
-*.ilk
-
-# Debugger Files
-*.pdb
-
-# Compiled Dynamic libraries
+*.a
 *.so
 *.dylib
-*.dll
 
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
-
-# Executables
-*.exe
-*.out
-*.app
-
-# debug information files
-*.dwo
+# 3. Ignore the standard default output
+a.out
