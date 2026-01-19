@@ -1,2 +1,2 @@
 # CPP-Workspace-2026
-Repository full of c++ tutorials 
+Repository of c++ tutorials 
